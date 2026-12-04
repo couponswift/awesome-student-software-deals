@@ -45,6 +45,7 @@ This list focuses on high-quality tools for developers, designers, and creators.
 - [Axure RP](https://www.axure.com/edu) - Free educational license for students and teachers.
 - [Working Copy](https://workingcopyapp.com/education/) - Free Pro features for this powerful iOS Git client.
 - [Sublime Text](https://www.sublimehq.com/store/text) - Unlimited evaluation period (Win/Mac/Linux).
+- [LogBrew](https://logbrew.co/en/pricing) - Generous free tier for error tracking, logs, and traces, with 100k errors and 50 GB of logs a month and no card needed.
 
 ## 🌐 Web & Domains
 
