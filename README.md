@@ -53,6 +53,7 @@ This list focuses on high-quality tools for developers, designers, and creators.
 - [Wix](https://www.wix.com/students/) - 50% off Yearly Premium plans for students.
 - [Squarespace](https://www.squarespace.com/students) - 50% off your first full year of Squarespace.
 - [Themeisle](https://themeisle.com/) - Free year of the Neve Agency WordPress theme (GitHub Student Pack).
+- [Liite](https://liite.co/education) - 60% off yearly Pro and Business plans for students and educators with a school email.
 
 ## 🤖 AI & Machine Learning
 
