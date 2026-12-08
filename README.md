@@ -129,15 +129,14 @@ This list focuses on high-quality tools for developers, designers, and creators.
 - [Udacity](https://www.udacity.com/scholarships) - Various scholarship programs.
 - [freeCodeCamp](https://www.freecodecamp.org/) - Always free, verified certifications.
 - [DataCamp](https://www.datacamp.com/universities) - Free access to the full platform for classrooms (requires teacher setup).
-
-
-
+- [AI Credits](https://aicredits.tech/deals#student-benefits) - Free, hand-verified directory of student AI discounts, no-card free LLM APIs, and cloud credits with exact eligibility rules and an expired-deals archive (no signup required).
 
 ---
 
 ## Contributing
 
 Contributions are welcome! Please read the verification rules before submitting a Pull Request.
+
 1. Deals must be **specifically** for students (or free tiers usable by students).
 2. Links must be **official** vendor pages.
 3. No affiliate links.
