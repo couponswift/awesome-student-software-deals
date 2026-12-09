@@ -64,7 +64,7 @@ This list focuses on high-quality tools for developers, designers, and creators.
 - [Polymer](https://www.polymersearch.com/) - Free Pro plan for students to visualize data with AI.
 - [Weights & Biases](https://wandb.ai/site/research/) - Free academic plan for tracking ML experiments.
 - [Roboflow](https://roboflow.com/) - Free public workspace usage for computer vision projects.
-- [Taskade](https://www.taskade.com/pricing) - Free plan for personal class projects. Taskade Genesis turns one prompt into a hosted app. New subscribers can use code CYBER for 30% off the first invoice on a yearly plan through December 31, 2026. Type CYBER on the payment page at checkout. Yearly plans qualify; monthly Starter, Pro, and Business do not. Not Enterprise or one-time license. Pro is $10 a month billed yearly ($120) before the code.
+- [Taskade](https://www.taskade.com/pricing) - Free plan for personal class projects. Taskade Genesis turns one prompt into a hosted app. New subscribers can use code CYBER for 30% off the first year of a yearly plan through December 31, 2026. Type CYBER on the payment page at checkout. Yearly plans qualify. Pro is $10 a month billed yearly ($120) before the code.
 
 ## 🎨 Design & Creative
 
