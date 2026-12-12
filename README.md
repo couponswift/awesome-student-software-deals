@@ -33,6 +33,7 @@ This list focuses on high-quality tools for developers, designers, and creators.
 - [Netlify](https://www.netlify.com/pricing/) - Free plan for personal projects with serverless functions and global deployment.
 - [Oracle Cloud](https://www.oracle.com/cloud/free/) - Free Tier includes two compute VMs, object storage, and data egress.
 - [Linode (Akamai)](https://www.linode.com/docs/guides/linode-for-education/) - Research and education grants available for credits.
+- [Simafri VPS for Students](https://www.simafri.com/en/free-vps-for-students/) - Free VPS with root SSH for 10 months for students at partner schools of Fondation Simafri.
 
 ## 💻 IDE & Developer Tools
 
