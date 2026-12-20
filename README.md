@@ -91,6 +91,7 @@ This list focuses on high-quality tools for developers, designers, and creators.
 - [ClickUp](https://clickup.com/pricing) - Student discount available upon request.
 - [Slack](https://slack.com/help/articles/206646877-Get-the-Slack-for-Education-discount) - 85% discount for education workspaces.
 - [Evernote](https://evernote.com/unidays) - 40% off Advanced annual plans for eligible students.
+- [VisualTimer.org](https://visualtimer.org/) - Free browser-based visual countdown timer (pie, bar, bomb, hourglass) and noise meter for study sessions and classrooms, no login required.
 
 ## 📊 Database & Analytics
 
