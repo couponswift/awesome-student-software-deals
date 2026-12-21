@@ -91,6 +91,7 @@ This list focuses on high-quality tools for developers, designers, and creators.
 - [ClickUp](https://clickup.com/pricing) - Student discount available upon request.
 - [Slack](https://slack.com/help/articles/206646877-Get-the-Slack-for-Education-discount) - 85% discount for education workspaces.
 - [Evernote](https://evernote.com/unidays) - 40% off Advanced annual plans for eligible students.
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; stored on your computer by default.
 
 ## 📊 Database & Analytics
 
