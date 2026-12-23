@@ -81,6 +81,8 @@ This list focuses on high-quality tools for developers, designers, and creators.
 
 - [Kilobat Pro for Students](https://kilobat.app/students) - Mac network diagnostics and hotspot data monitoring. Students aged 13+ enrolled in a degree-granting course can request one free year for two Macs using a school email, and renew while enrolled.
 - [Notion](https://www.notion.so/product/notion-for-education) - Free Education plan for students and educators.
+- [Free Resume Builder](https://freeresumebuilder.dev) - Free browser-based ATS-friendly resume builder for students and job seekers with instant PDF export.
+- [Compress PDF](https://compresspdf.dev) - Free online PDF compressor for shrinking assignment and portfolio PDFs without signup.
 - [Miro](https://miro.com/education-whiteboard/) - Free Education plan with unlimited boards.
 - [Trello](https://trello.com/education) - Discount available via Atlassian's education programs.
 - [Asana](https://asana.com/industry/students) - Free Starter plan for 12 months for students 18 and older.
