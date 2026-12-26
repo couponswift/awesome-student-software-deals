@@ -110,6 +110,7 @@ This list focuses on high-quality tools for developers, designers, and creators.
 - [PreSonus Studio One](https://www.presonus.com/en/buy-studio-one-education.html) - Discounts for students and educators.
 - [Bitwig Studio](https://www.bitwig.com/buy/educational/) - Educational discount availability.
 - [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) - The standard free version is incredibly powerful for students; Studio has a one-time fee.
+- [Chroma Audio and Chroma Pocket](https://haidood.github.io/chroma-release/) - 5 permanently free Win64 and macOS VST3/AU audio mixing plugins ($0) plus the free zero-signup browser WebAudio groovebox Chroma Pocket ($0) for music students and indie creators, with MIT Homebrew Cask install, published SHA-256 checksums, and optional $5/$15 lifetime suites.
 
 ## 🔒 Security & Privacy
 
