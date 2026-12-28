@@ -135,6 +135,8 @@ This list focuses on high-quality tools for developers, designers, and creators.
 
 ---
 
+- [dpeakm 学生优惠指南](https://dpeakm.com/freebies/) - Chinese step-by-step guides to student software deals with region eligibility.
+
 ## Contributing
 
 Contributions are welcome! Please read the verification rules before submitting a Pull Request.
