@@ -91,6 +91,7 @@ This list focuses on high-quality tools for developers, designers, and creators.
 - [ClickUp](https://clickup.com/pricing) - Student discount available upon request.
 - [Slack](https://slack.com/help/articles/206646877-Get-the-Slack-for-Education-discount) - 85% discount for education workspaces.
 - [Evernote](https://evernote.com/unidays) - 40% off Advanced annual plans for eligible students.
+- [Jobs Every Hour Resume Builder](https://jobseveryhour.com/resume/) - Free for everyone, students included: 31 templates, one of them for students, with PDF and Word download. No account and no watermark.
 
 ## 📊 Database & Analytics
 
