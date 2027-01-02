@@ -129,6 +129,7 @@ This list focuses on high-quality tools for developers, designers, and creators.
 - [Udacity](https://www.udacity.com/scholarships) - Various scholarship programs.
 - [freeCodeCamp](https://www.freecodecamp.org/) - Always free, verified certifications.
 - [DataCamp](https://www.datacamp.com/universities) - Free access to the full platform for classrooms (requires teacher setup).
+- [Sidechair Trading](https://sidechair.trading/) - Free plan with charts for 149 markets, Pine Script backtests and bar replay.
 
 
 
